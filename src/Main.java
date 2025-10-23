@@ -70,6 +70,6 @@ public class Main {
         }
 
         System.out.println("Thanks for playing!");
-        in.close();
+        System.exit(0);
     }
 }
